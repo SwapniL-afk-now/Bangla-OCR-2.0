@@ -66,6 +66,12 @@ checkpoints/
 *.png
 !bbox_test_output/*.png
 
+# Exclude non-OCR files (math/EGAS research code)
+egas_agent.py
+lrpo.py
+run_ttt.sh
+test_bbox_visual.py
+
 # Secrets
 .env
 *.pem
